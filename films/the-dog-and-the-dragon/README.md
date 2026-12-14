@@ -4,7 +4,7 @@
 
 An animated adaptation of Brandon Sanderson’s story, based on the supplied transcript. This second cut follows the little dog from the hilltop to the farmhouse hearth. It ends at the first “The end.”
 
-[Watch or download the compact review copy](output/review.mp4) · [English subtitles](output/The-Dog-and-the-Dragon-v2.srt) · [Narration and timing](story.txt)
+[Watch or download the compact review copy](output/review.mp4) · [English subtitles](output/The-Dog-and-the-Dragon-v2.srt) · [Narration and timing](story.txt) · [First-cut artwork](artwork/v1/)
 
 The master runs **5 min 45.4 s**. It contains 10,362 frames at 1280 × 720 and 30 fps, stereo AAC audio, 105 optional English captions and seven chapter markers.
 

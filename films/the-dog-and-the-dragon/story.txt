@@ -1,0 +1,77 @@
+# shot   speaker   hold after line in seconds   take seed   dialogue
+sky N .52 21 The dragon was a brilliant, pearlescent color, with silver running along the contours of its body.
+hill N .42 22 One day, a dog saw this dragon flying overhead.
+awe N .45 23 The dog marveled, as one might expect. He'd never seen anything so majestic, or grand.
+boast N .4 24 As it swept past, the dragon called out a mighty challenge, demanding, in the human tongue, that all acknowledge its beauty!
+small N .37 25 Now, the dog wasn't particularly large. Even for a dog.
+jog N .4 26 He was white, with brown spots and floppy ears. A common variety, of a common species, of a very common animal.
+resolve N .72 27 But today, he'd seen perfection. And he'd been presented with a goal.
+dream N 1.24 28 He was going to become a dragon.
+dusk N .83 29 The dog sat upon that hilltop through an entire night and day. Staring. Thinking. Dreaming.
+home N .3 30 Finally, he returned to the farm.
+herd N .35 31 Now, the other dogs all had jobs. Chasing livestock, for example, or guarding the perimeter.
+idle N .45 32 He, as the smallest, was seldom given any duty. Perhaps, to another, this would be liberating.
+alone N .82 33 To him, it had always been humiliating.
+plan N .52 34 Now, any problem is merely a set of smaller problems, to be overcome in sequence.
+three N .32 35 First, he would need colorful scales. Second, he'd have to learn the language of men.
+third N .8 36 And third? Well, he'd have to fly.
+seeds N .34 37 Scales seemed easiest. The farmer had seeds of every imaginable color, each the shape of a little scale.
+plant N .32 38 The dog, who was no thief, borrowed a few. He dug holes with his paws, and planted the seeds carefully with his mouth.
+water N .4 39 Each morning, gripping a watering can in his teeth, the little dog watered every single seed.
+sprout N .5 40 He learned to weed, and to fertilize. And eventually, he was rewarded with his very own crop!
+roll N .52 41 After replacing what he'd borrowed, the dog got himself wet, and rolled in the seeds.
+show P .25 42 Do you admire my wonderful new scales?
+proud P .52 43 Don't I look like a dragon?
+mock1 N .15 44 The other dogs laughed.
+answer1 D .37 45 Those aren't scales! You look silly. Go back to being a dog!
+slump N .49 46 He slunk away. He'd failed at his very first task.
+rebound N .54 47 Still, if he could speak with the grand voice of a dragon, surely then they'd see!
+toddle N .35 48 The farmer had three children. One of them, quite conveniently, was also learning to speak.
+play N .34 49 So the dog played with the baby, and listened as he began to form words.
+howl N .46 50 Soon, he could understand the children perfectly. But try as he might, his tongue simply wouldn't work like a human tongue.
+lesson N .45 51 Then, one afternoon, he saw the farmer's daughter making words. With a pencil!
+learn N .42 52 Here was a way to speak without a human tongue! He studied every letter she made.
+trace N .48 53 He failed many times. Eventually, he learned to scratch the letters in the dirt himself.
+names N .46 54 He hurried to the other dogs, and wrote their names.
+read N .52 55 Now, there was one small difficulty. The other dogs couldn't read.
+answer2 D .38 56 That's no dragon's voice! You're speaking so quietly, nobody can hear you!
+laugh2 D .45 57 Go back to being a dog!
+rain N .78 58 As the rain washed his words away, the dog realized they were right.
+hope N .52 59 But there was still hope. If he could just fly!
+barn N .48 60 In the barn, the farmer used a rope and a pulley to hoist bales of hay into the loft.
+bales N .47 61 The bales soared through the air. This was essentially flying, was it not?
+pull N .32 62 The dog practiced pulling on the rope himself.
+balance N .47 63 A weight on the other end, he discovered, could make a bale descend slowly, and safely.
+harness N .33 64 He fashioned a harness from his leash, and balanced the rope with a sack just a little lighter than he was.
+loft N .57 65 Then he called the other dogs into the barn, climbed to the very edge of the loft, and leaped!
+flight N .55 66 It worked! He was flying!
+glide N .38 67 He felt the air rush past his ears, and saw the whole world spread out beneath him.
+land N .65 68 When he landed, he felt so proud. So free!
+mock3 N .42 69 The other dogs laughed the loudest they'd ever laughed.
+answer3 D .26 70 That's not flying! You fell slowly!
+laugh3 D .61 71 You look so stupid and silly. Go back to being a dog!
+lost N .62 72 This, at long last, crushed the little dog's hopes.
+down N 1.02 73 He was too small. Too quiet. Too silly.
+startle N .45 74 What was that?
+rush N .24 75 Shouting? Yells of panic? The dog raced out of the barn.
+well N .31 76 The family was huddled around the farmyard well. It was barely wide enough for the bucket.
+peer N .35 77 Far below, in the darkness, he heard crying, and splashing.
+waterline N .79 78 The littlest child had fallen into the well. He was drowning.
+still N .82 79 There was nothing to be done.
+idea N .47 80 Or... was there?
+command N .31 81 In a flash, the dog knew what to do. He scratched two words in the dirt.
+lower N .57 82 Lower me.
+hook N .21 83 The eldest son tied the rope to his harness. The farmer grabbed the crank.
+jump N .42 459 And the little dog leaped.
+descend N .41 85 Down, down, into the darkness, he flew.
+dive N .28 86 He plunged his snout into the water, and caught hold of the baby's clothing with his teeth.
+rise N .53 87 When the family hauled him back up, the little dog was holding the child.
+saved N 1.08 88 Wet, crying, but very much alive!
+dinner N .52 89 That night, the family set a place for the little dog at their table, and gave him a sweater to keep him warm.
+cake N .37 90 They served a feast of food he'd helped grow, and a slice of birthday cake, in honor of the child whose life he'd saved.
+outside N .64 514 The other dogs slept out in the cold barn. Did I mention the roof leaked?
+hearth N .66 92 But the little dog snuggled into a warm bed beside the fire, hugged by the farmer's children, his belly full.
+sad N .93 93 And as he did, the dog thought sadly to himself,
+wish P .86 649 I could not become a dragon.
+failure P 1.72 95 I am an utter and complete failure.
+end N 3.0 96 The end.

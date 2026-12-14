@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+assets/
+build/
+output/The-Dog-and-the-Dragon-v2.mp4
